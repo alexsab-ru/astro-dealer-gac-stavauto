@@ -1665,10 +1665,10 @@
       <year>2026</year>
       <vin>LMGNC3S80T1002342</vin>
       <price>6399000</price>
-      <sale_price>6199000</sale_price>
+      <sale_price>6399000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>0</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -1699,10 +1699,10 @@
       <year>2026</year>
       <vin>LMGNC3S80T1002343</vin>
       <price>6399000</price>
-      <sale_price>6199000</sale_price>
+      <sale_price>6399000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>200000</max_benefit>
+      <max_benefit>0</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
