@@ -72,78 +72,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LMGAE3G81T1004909</unique_id>
-      <url>https://gac-stavauto.alexsab.ru/cars/gac-gs4-20-at-231-hp-4wd-gl-gray-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>GS4</folder_id>
-      <year>2026</year>
-      <vin>LMGAE3G81T1004909</vin>
-      <price>3949000</price>
-      <sale_price>3549000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/0/full.webp?v=031400288957</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/1/full.webp?v=a8f27eac0038</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/2/full.webp?v=7d7e36c420e9</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/3/full.webp?v=f0214abcaad8</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/4/full.webp?v=90bddd4185e6</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/5/full.webp?v=d8432e505992</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/6/full.webp?v=12d0afa24cc7</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/7/full.webp?v=ae0a20e0f5d4</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/8/full.webp?v=3ea54c88f8b9</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/9/full.webp?v=f11a431410b5</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/10/full.webp?v=180a8debb9d6</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/11/full.webp?v=cec89f9b4c98</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/12/full.webp?v=24acc0e0f3c0</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/13/full.webp?v=46d5b21e10fb</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/14/full.webp?v=2591e51034d8</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/15/full.webp?v=108ca41c22d6</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/16/full.webp?v=fcc001d18084</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LMGAE3G81T1004910</unique_id>
-      <url>https://gac-stavauto.alexsab.ru/cars/gac-gs4-20-at-231-hp-4wd-gl-gray-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>GS4</folder_id>
-      <year>2026</year>
-      <vin>LMGAE3G81T1004910</vin>
-      <price>3949000</price>
-      <sale_price>3549000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/0/full.webp?v=031400288957</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/1/full.webp?v=a8f27eac0038</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/2/full.webp?v=7d7e36c420e9</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/3/full.webp?v=f0214abcaad8</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/4/full.webp?v=90bddd4185e6</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/5/full.webp?v=d8432e505992</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/6/full.webp?v=12d0afa24cc7</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/7/full.webp?v=ae0a20e0f5d4</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/8/full.webp?v=3ea54c88f8b9</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/9/full.webp?v=f11a431410b5</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/10/full.webp?v=180a8debb9d6</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/11/full.webp?v=cec89f9b4c98</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/12/full.webp?v=24acc0e0f3c0</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/13/full.webp?v=46d5b21e10fb</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/14/full.webp?v=2591e51034d8</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/15/full.webp?v=108ca41c22d6</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/16/full.webp?v=fcc001d18084</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LMGAE3G83T1005415</unique_id>
       <url>https://gac-stavauto.alexsab.ru/cars/gac-gs4-20-at-231-hp-4wd-gl-white-2026/</url>
       <mark_id>Gac</mark_id>
@@ -497,10 +425,10 @@
       <year>2026</year>
       <vin>LMGJF3S85T1000530</vin>
       <price>7099000</price>
-      <sale_price>6699000</sale_price>
+      <sale_price>6599000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
+      <max_benefit>500000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -534,10 +462,10 @@
       <year>2026</year>
       <vin>LMGJF3S85T1000531</vin>
       <price>7099000</price>
-      <sale_price>6699000</sale_price>
+      <sale_price>6599000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
+      <max_benefit>500000</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -711,10 +639,10 @@
       <year>2026</year>
       <vin>LMGJF3S8XT1001141</vin>
       <price>6899000</price>
-      <sale_price>6499000</sale_price>
+      <sale_price>6399000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
+      <max_benefit>500000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -744,10 +672,10 @@
       <year>2026</year>
       <vin>LMGJF3S8XT1001142</vin>
       <price>6899000</price>
-      <sale_price>6499000</sale_price>
+      <sale_price>6399000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>400000</max_benefit>
+      <max_benefit>500000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
@@ -1000,6 +928,8 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1065892/9/full.webp?v=d1eb76422b1c</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1065892/10/full.webp?v=465aab829470</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1065892/11/full.webp?v=82cc28d03c1a</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1065892/12/full.webp?v=6528562882b4</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1065892/13/full.webp?v=afbcb6cb99d4</image>
       </images>
     </car>
     <car>
@@ -1031,6 +961,8 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1065893/9/full.webp?v=d1eb76422b1c</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1065893/10/full.webp?v=465aab829470</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1065893/11/full.webp?v=82cc28d03c1a</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1065893/12/full.webp?v=6528562882b4</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1065893/13/full.webp?v=afbcb6cb99d4</image>
       </images>
     </car>
     <car>
@@ -1530,6 +1462,7 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1065064/9/full.webp?v=413ce046fc56</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1065064/10/full.webp?v=2be5b38e814f</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1065064/11/full.webp?v=3623bc2fe7dd</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1065064/12/full.webp?v=af18df417c55</image>
       </images>
     </car>
     <car>
@@ -1561,6 +1494,7 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1065065/9/full.webp?v=413ce046fc56</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1065065/10/full.webp?v=2be5b38e814f</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1065065/11/full.webp?v=3623bc2fe7dd</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1065065/12/full.webp?v=af18df417c55</image>
       </images>
     </car>
     <car>

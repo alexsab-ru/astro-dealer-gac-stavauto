@@ -50,54 +50,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LMGAE3G81T1004909</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-gs4-20-at-231-hp-4wd-gl-gray-2026/</link>
-    <brand>Gac</brand>
-    <model>GS4</model>
-    <year>2026</year>
-    <title>Gac GS4 GL 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004909/0/full.webp?v=031400288957</image_link>
-    <price>3949000 RUB</price>
-    <sale_price>3549000 RUB</sale_price>
-    <min_price>3549000 RUB</min_price>
-    <max_price>3949000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGAE3G81T1004909</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LMGAE3G81T1004910</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-gs4-20-at-231-hp-4wd-gl-gray-2026/</link>
-    <brand>Gac</brand>
-    <model>GS4</model>
-    <year>2026</year>
-    <title>Gac GS4 GL 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G81T1004910/0/full.webp?v=031400288957</image_link>
-    <price>3949000 RUB</price>
-    <sale_price>3549000 RUB</sale_price>
-    <min_price>3549000 RUB</min_price>
-    <max_price>3949000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGAE3G81T1004910</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LMGAE3G83T1005415</id>
     <link>https://gac-stavauto.alexsab.ru/cars/gac-gs4-20-at-231-hp-4wd-gl-white-2026/</link>
     <brand>Gac</brand>
@@ -346,8 +298,8 @@
     <title>Gac S9 SX Premium 2026</title>
     <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S85T1000530/0/full.webp?v=3dd99673e378</image_link>
     <price>7099000 RUB</price>
-    <sale_price>6699000 RUB</sale_price>
-    <min_price>6699000 RUB</min_price>
+    <sale_price>6599000 RUB</sale_price>
+    <min_price>6599000 RUB</min_price>
     <max_price>7099000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г.</description>
@@ -370,8 +322,8 @@
     <title>Gac S9 SX Premium 2026</title>
     <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S85T1000531/0/full.webp?v=3dd99673e378</image_link>
     <price>7099000 RUB</price>
-    <sale_price>6699000 RUB</sale_price>
-    <min_price>6699000 RUB</min_price>
+    <sale_price>6599000 RUB</sale_price>
+    <min_price>6599000 RUB</min_price>
     <max_price>7099000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г.</description>
@@ -490,8 +442,8 @@
     <title>Gac S9 SX Premium 2026</title>
     <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S8XT1001141/0/full.webp?v=92ae4870149a</image_link>
     <price>6899000 RUB</price>
-    <sale_price>6499000 RUB</sale_price>
-    <min_price>6499000 RUB</min_price>
+    <sale_price>6399000 RUB</sale_price>
+    <min_price>6399000 RUB</min_price>
     <max_price>6899000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г.</description>
@@ -514,8 +466,8 @@
     <title>Gac S9 SX Premium 2026</title>
     <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S8XT1001142/0/full.webp?v=92ae4870149a</image_link>
     <price>6899000 RUB</price>
-    <sale_price>6499000 RUB</sale_price>
-    <min_price>6499000 RUB</min_price>
+    <sale_price>6399000 RUB</sale_price>
+    <min_price>6399000 RUB</min_price>
     <max_price>6899000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г.</description>
