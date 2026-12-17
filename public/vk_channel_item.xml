@@ -290,54 +290,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LMGJF3S85T1000530</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-s9-15hyb-at-340-hp-4wd-sx-premium-black-2026/</link>
-    <brand>Gac</brand>
-    <model>S9</model>
-    <year>2026</year>
-    <title>Gac S9 SX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S85T1000530/0/full.webp?v=3dd99673e378</image_link>
-    <price>7099000 RUB</price>
-    <sale_price>6599000 RUB</sale_price>
-    <min_price>6599000 RUB</min_price>
-    <max_price>7099000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGJF3S85T1000530</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LMGJF3S85T1000531</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-s9-15hyb-at-340-hp-4wd-sx-premium-black-2026/</link>
-    <brand>Gac</brand>
-    <model>S9</model>
-    <year>2026</year>
-    <title>Gac S9 SX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S85T1000531/0/full.webp?v=3dd99673e378</image_link>
-    <price>7099000 RUB</price>
-    <sale_price>6599000 RUB</sale_price>
-    <min_price>6599000 RUB</min_price>
-    <max_price>7099000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGJF3S85T1000531</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LMGJF3S86T1000925</id>
     <link>https://gac-stavauto.alexsab.ru/cars/gac-s9-15hyb-at-340-hp-4wd-sx-premium-white-2026/</link>
     <brand>Gac</brand>
@@ -670,54 +622,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LMGJU3G83T1065893</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LMGJU3G83T1066850</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-gs8-ii-dragon-20-at-231-hp-4wd-gx-premium-gray-2026/</link>
-    <brand>Gac</brand>
-    <model>GS8, II</model>
-    <year>2026</year>
-    <title>Gac GS8, II GX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1066850/0/full.webp?v=cc814843fa00</image_link>
-    <price>5349000 RUB</price>
-    <sale_price>4749000 RUB</sale_price>
-    <min_price>4749000 RUB</min_price>
-    <max_price>5349000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS8, II, GX Premium, Dragon 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGJU3G83T1066850</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LMGJU3G83T1066851</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-gs8-ii-dragon-20-at-231-hp-4wd-gx-premium-gray-2026/</link>
-    <brand>Gac</brand>
-    <model>GS8, II</model>
-    <year>2026</year>
-    <title>Gac GS8, II GX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G83T1066851/0/full.webp?v=cc814843fa00</image_link>
-    <price>5349000 RUB</price>
-    <sale_price>4749000 RUB</sale_price>
-    <min_price>4749000 RUB</min_price>
-    <max_price>5349000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS8, II, GX Premium, Dragon 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGJU3G83T1066851</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
