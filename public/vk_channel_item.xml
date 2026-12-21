@@ -50,54 +50,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LMGAE3G83T1005415</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-gs4-20-at-231-hp-4wd-gl-white-2026/</link>
-    <brand>Gac</brand>
-    <model>GS4</model>
-    <year>2026</year>
-    <title>Gac GS4 GL 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G83T1005415/0/full.webp?v=34e5cf8cffb6</image_link>
-    <price>3949000 RUB</price>
-    <sale_price>3549000 RUB</sale_price>
-    <min_price>3549000 RUB</min_price>
-    <max_price>3949000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGAE3G83T1005415</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LMGAE3G83T1005416</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-gs4-20-at-231-hp-4wd-gl-white-2026/</link>
-    <brand>Gac</brand>
-    <model>GS4</model>
-    <year>2026</year>
-    <title>Gac GS4 GL 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G83T1005416/0/full.webp?v=34e5cf8cffb6</image_link>
-    <price>3949000 RUB</price>
-    <sale_price>3549000 RUB</sale_price>
-    <min_price>3549000 RUB</min_price>
-    <max_price>3949000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGAE3G83T1005416</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LMGAE3G84T1006198</id>
     <link>https://gac-stavauto.alexsab.ru/cars/gac-gs4-20-at-231-hp-4wd-gl-white-2026/</link>
     <brand>Gac</brand>
@@ -670,54 +622,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LMGJU3G84T1065319</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LMGJU3G85T1064243</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-gs8-ii-dragon-20-at-231-hp-4wd-gt-black-2026/</link>
-    <brand>Gac</brand>
-    <model>GS8, II</model>
-    <year>2026</year>
-    <title>Gac GS8, II GT 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G85T1064243/0/full.webp?v=ae41a063e7f1</image_link>
-    <price>4949000 RUB</price>
-    <sale_price>4349000 RUB</sale_price>
-    <min_price>4349000 RUB</min_price>
-    <max_price>4949000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS8, II, GT, Dragon 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGJU3G85T1064243</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LMGJU3G85T1064244</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-gs8-ii-dragon-20-at-231-hp-4wd-gt-black-2026/</link>
-    <brand>Gac</brand>
-    <model>GS8, II</model>
-    <year>2026</year>
-    <title>Gac GS8, II GT 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G85T1064244/0/full.webp?v=ae41a063e7f1</image_link>
-    <price>4949000 RUB</price>
-    <sale_price>4349000 RUB</sale_price>
-    <min_price>4349000 RUB</min_price>
-    <max_price>4949000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac GS8, II, GT, Dragon 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGJU3G85T1064244</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
