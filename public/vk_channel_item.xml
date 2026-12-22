@@ -194,54 +194,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LMGJF3S83T1001420</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-s9-15hyb-at-340-hp-4wd-sx-premium-black-2026/</link>
-    <brand>Gac</brand>
-    <model>S9</model>
-    <year>2026</year>
-    <title>Gac S9 SX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S83T1001420/0/full.webp?v=3636cde6245d</image_link>
-    <price>6899000 RUB</price>
-    <sale_price>6499000 RUB</sale_price>
-    <min_price>6499000 RUB</min_price>
-    <max_price>6899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGJF3S83T1001420</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LMGJF3S83T1001421</id>
-    <link>https://gac-stavauto.alexsab.ru/cars/gac-s9-15hyb-at-340-hp-4wd-sx-premium-black-2026/</link>
-    <brand>Gac</brand>
-    <model>S9</model>
-    <year>2026</year>
-    <title>Gac S9 SX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S83T1001421/0/full.webp?v=3636cde6245d</image_link>
-    <price>6899000 RUB</price>
-    <sale_price>6499000 RUB</sale_price>
-    <min_price>6499000 RUB</min_price>
-    <max_price>6899000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LMGJF3S83T1001421</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LMGJF3S86T1000925</id>
     <link>https://gac-stavauto.alexsab.ru/cars/gac-s9-15hyb-at-340-hp-4wd-sx-premium-white-2026/</link>
     <brand>Gac</brand>
