@@ -102,6 +102,7 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G83T1006239/11/full.webp?v=52557dcec171</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G83T1006239/12/full.webp?v=eb4cb4e87cc1</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G83T1006239/13/full.webp?v=1b4ceaa90f49</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G83T1006239/14/full.webp?v=df04fc603106</image>
       </images>
     </car>
     <car>
@@ -135,6 +136,7 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G83T1006240/11/full.webp?v=52557dcec171</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G83T1006240/12/full.webp?v=eb4cb4e87cc1</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G83T1006240/13/full.webp?v=1b4ceaa90f49</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGAE3G83T1006240/14/full.webp?v=df04fc603106</image>
       </images>
     </car>
     <car>
@@ -358,6 +360,8 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S81T1001240/11/full.webp?v=74cf55f2ce59</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S81T1001240/12/full.webp?v=0a2e80b5b0ea</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S81T1001240/13/full.webp?v=a9bfdc517553</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S81T1001240/14/full.webp?v=7aef7f71e327</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S81T1001240/15/full.webp?v=88f4007f61f4</image>
       </images>
     </car>
     <car>
@@ -391,6 +395,8 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S81T1001241/11/full.webp?v=74cf55f2ce59</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S81T1001241/12/full.webp?v=0a2e80b5b0ea</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S81T1001241/13/full.webp?v=a9bfdc517553</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S81T1001241/14/full.webp?v=7aef7f71e327</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S81T1001241/15/full.webp?v=88f4007f61f4</image>
       </images>
     </car>
     <car>
@@ -424,6 +430,8 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S82T1001764/11/full.webp?v=ad71a183a3a1</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S82T1001764/12/full.webp?v=b6a9b934eabb</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S82T1001764/13/full.webp?v=ef364bee6304</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S82T1001764/14/full.webp?v=62483b66bdad</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S82T1001764/15/full.webp?v=7dc14bc6d03c</image>
       </images>
     </car>
     <car>
@@ -457,6 +465,8 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S82T1001765/11/full.webp?v=ad71a183a3a1</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S82T1001765/12/full.webp?v=b6a9b934eabb</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S82T1001765/13/full.webp?v=ef364bee6304</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S82T1001765/14/full.webp?v=62483b66bdad</image>
+        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJF3S82T1001765/15/full.webp?v=7dc14bc6d03c</image>
       </images>
     </car>
     <car>
@@ -1253,74 +1263,6 @@
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1068676/12/full.webp?v=990d617c1b51</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1068676/13/full.webp?v=98ae56bc98b4</image>
         <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGJU3G8XT1068676/14/full.webp?v=3f9c4af86b42</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LMGNC3S80T1002342</unique_id>
-      <url>https://gac-stavauto.alexsab.ru/cars/gac-s7-15hyb-at-340-hp-4wd-sx-premium-gray-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>S7</folder_id>
-      <year>2026</year>
-      <vin>LMGNC3S80T1002342</vin>
-      <price>6399000</price>
-      <sale_price>6099000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>300000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Gac S7, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/0/full.webp?v=451234330f1a</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/1/full.webp?v=98ff1561ccaa</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/2/full.webp?v=cd4d8a536917</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/3/full.webp?v=b0213c2f34de</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/4/full.webp?v=3f594bc5b8bf</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/5/full.webp?v=511583186f1c</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/6/full.webp?v=7a1226f0b773</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/7/full.webp?v=e2c8053fa57b</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/8/full.webp?v=4317f4a64a4e</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/9/full.webp?v=52986e38cec8</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/10/full.webp?v=f6a7e15b4cd3</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/11/full.webp?v=25fdd63a44d9</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/12/full.webp?v=e64df10c5a28</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/13/full.webp?v=0ef7400a024c</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002342/14/full.webp?v=bc160ce04c79</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LMGNC3S80T1002343</unique_id>
-      <url>https://gac-stavauto.alexsab.ru/cars/gac-s7-15hyb-at-340-hp-4wd-sx-premium-gray-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>S7</folder_id>
-      <year>2026</year>
-      <vin>LMGNC3S80T1002343</vin>
-      <price>6399000</price>
-      <sale_price>6099000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>300000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Gac S7, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/0/full.webp?v=451234330f1a</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/1/full.webp?v=98ff1561ccaa</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/2/full.webp?v=cd4d8a536917</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/3/full.webp?v=b0213c2f34de</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/4/full.webp?v=3f594bc5b8bf</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/5/full.webp?v=511583186f1c</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/6/full.webp?v=7a1226f0b773</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/7/full.webp?v=e2c8053fa57b</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/8/full.webp?v=4317f4a64a4e</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/9/full.webp?v=52986e38cec8</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/10/full.webp?v=f6a7e15b4cd3</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/11/full.webp?v=25fdd63a44d9</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/12/full.webp?v=e64df10c5a28</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/13/full.webp?v=0ef7400a024c</image>
-        <image>https://img.upspace.ru/cars/gac-stavauto.alexsab.ru/new/LMGNC3S80T1002343/14/full.webp?v=bc160ce04c79</image>
       </images>
     </car>
   </cars>
